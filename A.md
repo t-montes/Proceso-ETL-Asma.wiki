@@ -1,1 +1,1 @@
-sample B page
+sample C page
